@@ -1,5 +1,6 @@
-// Schedule Ngoại và tui Facebook + Instagram image posts through the Buffer API (Ngoại và tui's own Buffer organization).
-// Runs in GitHub Actions (.github/workflows/schedule-nvt.yml). Node 20+, no dependencies. Secret: BUFFER_API_KEY_NVT.
+// Schedule Facebook + Instagram image posts of one comic channel through the Buffer API (the channel's own Buffer organization).
+// Used by Ngoại và tui (CHANNEL_DIR=ngoai-va-tui, secret BUFFER_API_KEY_NVT); any other channel copies the folder layout
+// and the workflow (see ngoai-va-tui/README.md). Node 20+, no dependencies. Key env: BUFFER_KEY.
 //
 //   MODE=channels  list the organization's channels (check Facebook + Instagram are connected)
 //   MODE=dry-run   show what would be scheduled now; changes nothing in Buffer
@@ -13,11 +14,11 @@ import fs from "node:fs";
 import crypto from "node:crypto";
 
 const API = "https://api.buffer.com";
-const KEY = process.env.BUFFER_API_KEY_NVT;
+const KEY = process.env.BUFFER_KEY || process.env.BUFFER_API_KEY_NVT;
 const MODE = process.env.MODE || "dry-run";
 const ONLY = (process.env.ONLY || "").trim();
 const CHANNELS = (process.env.CHANNELS || "").split(",").map((s) => s.trim()).filter(Boolean);
-const DIR = "ngoai-va-tui";
+const DIR = process.env.CHANNEL_DIR || "ngoai-va-tui";
 const cfg = JSON.parse(fs.readFileSync(`${DIR}/posts.json`, "utf8"));
 const STATE = `${DIR}/state.json`;
 const state = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, "utf8")) : {};
@@ -26,7 +27,7 @@ const REPO = "khanhdv192/paper-firends-shorts";
 const sha = (buf) => crypto.createHash("sha256").update(buf).digest("hex");
 
 async function gql(query, variables = {}) {
-  if (!KEY) throw new Error("BUFFER_API_KEY_NVT secret is not set (repo Settings -> Secrets and variables -> Actions)");
+  if (!KEY) throw new Error("Buffer key secret is not set for this channel (repo Settings -> Secrets and variables -> Actions)");
   const r = await fetch(API, { method: "POST", headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify({ query, variables }) });
   const j = await r.json().catch(() => ({}));

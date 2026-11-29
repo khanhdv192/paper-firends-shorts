@@ -32,7 +32,8 @@ jobs:
           node-version: 24
       - name: Schedule
         env:
-          BUFFER_API_KEY_NVT: ${{ secrets.BUFFER_API_KEY_NVT }}
+          BUFFER_KEY: ${{ secrets.BUFFER_API_KEY_NVT }}
+          CHANNEL_DIR: ngoai-va-tui
           MODE: ${{ inputs.mode || 'schedule' }}
           ONLY: ${{ inputs.only }}
           CHANNELS: ${{ inputs.channels }}

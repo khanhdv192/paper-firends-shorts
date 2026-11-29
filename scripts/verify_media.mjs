@@ -11,11 +11,10 @@ const posts = [
   ...JSON.parse(fs.readFileSync("posts.json", "utf8")).posts,
   ...(fs.existsSync("releases.json") ? JSON.parse(fs.readFileSync("releases.json", "utf8")).posts : []),   // thumbnail images
   ...(fs.existsSync("community.json") ? JSON.parse(fs.readFileSync("community.json", "utf8")).posts : []), // game posts
-  // Ngoại và tui: FB/IG carousel images that Buffer pulls from this repo (one entry per image)
-  ...(fs.existsSync("ngoai-va-tui/fbig/manifest.json")
-    ? Object.values(JSON.parse(fs.readFileSync("ngoai-va-tui/fbig/manifest.json", "utf8"))).flat()
-        .map((e) => ({ ...e, kind: "nvt", key: e.file.replace("ngoai-va-tui/fbig/", "nvt/") }))
-    : []),
+  // Comic channels (ngoai-va-tui/, ong-ba-nha-toi/…): FB/IG carousel images Buffer pulls from this repo, one entry per image
+  ...fs.readdirSync(".").filter((d) => fs.existsSync(`${d}/fbig/manifest.json`))
+    .flatMap((d) => Object.values(JSON.parse(fs.readFileSync(`${d}/fbig/manifest.json`, "utf8"))).flat()
+      .map((e) => ({ ...e, kind: "nvt", key: e.file.replace("/fbig/", "/") }))),
 ];
 const file = (p) => p.kind === "release" ? p.image : p.kind === "game" ? p.media : p.kind === "nvt" ? p.file : p.video;
 export const pinnedUrl = (p) => `https://raw.githubusercontent.com/${REPO}/${p.media_commit}/${file(p)}`;
