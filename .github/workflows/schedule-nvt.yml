@@ -1,0 +1,51 @@
+name: Schedule Ngoại và tui to Buffer
+
+on:
+  schedule:
+    - cron: "5 13 * * *"        # every day 20:05 VN, right after the 19:30 post frees a slot in Buffer
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "channels = list accounts · dry-run = show only · schedule = create posts"
+        type: choice
+        options: [dry-run, channels, schedule]
+        default: dry-run
+      only:
+        description: "only this post key, e.g. 2026-12-13-ep12-goi-ma"
+        required: false
+      channels:
+        description: "only these networks, e.g. facebook (empty = both)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency: buffer-schedule-nvt
+
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Schedule
+        env:
+          BUFFER_API_KEY_NVT: ${{ secrets.BUFFER_API_KEY_NVT }}
+          MODE: ${{ inputs.mode || 'schedule' }}
+          ONLY: ${{ inputs.only }}
+          CHANNELS: ${{ inputs.channels }}
+        run: node scripts/schedule_nvt.mjs
+      - name: Save what was scheduled
+        if: always()
+        run: |
+          if ! git diff --quiet ngoai-va-tui/state.json; then
+            git config user.name "paper-friends-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add ngoai-va-tui/state.json && git commit -m "Ngoại và tui: update scheduled state"
+            for i in 1 2 3 4 5; do
+              git pull --rebase -q origin main && git push && break
+              sleep $((i * 5))
+            done
+          fi
