@@ -599,9 +599,9 @@
   },
   {
    "file": "ngoai-va-tui/fbig/2026-12-13/fb.jpg",
-   "bytes": 450905,
-   "sha256": "2cde23e862d56cdc3456ee15b559bb95f84b75d02d3f9ae1a9a713346fcb5bb7",
-   "media_commit": "578a674d5abe1df5124d4dcc138c4901a76b0ceb",
+   "bytes": 444959,
+   "sha256": "ceec6c6af8fa5b7be73c7e5016320e0c0b66557cb34cb6535cd4d0c039650f4c",
+   "media_commit": "fdb50f5081c7eddb5c0bc917f526b037ae993543",
    "network": "facebook"
   }
  ]
