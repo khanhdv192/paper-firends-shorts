@@ -547,5 +547,62 @@
    "sha256": "688e6f84e4e54e60c75256a5cc8cc2fef7816b37cc5a9421f49c5ee521d41115",
    "media_commit": "23e5262a48cb34f16d86a3f695d60867481d382f"
   }
+ ],
+ "2026-12-13": [
+  {
+   "file": "ngoai-va-tui/fbig/2026-12-13/01.jpg",
+   "bytes": 375202,
+   "sha256": "a1ed458e0792c34efdadfc13072d8354f2d2f70fd73f50f106b1d93dbc9ec201",
+   "media_commit": "578a674d5abe1df5124d4dcc138c4901a76b0ceb"
+  },
+  {
+   "file": "ngoai-va-tui/fbig/2026-12-13/02.jpg",
+   "bytes": 396896,
+   "sha256": "05931991ca965b052837d66da521c91f8127f449b7d8ce5ea04408db03029c8d",
+   "media_commit": "578a674d5abe1df5124d4dcc138c4901a76b0ceb"
+  },
+  {
+   "file": "ngoai-va-tui/fbig/2026-12-13/03.jpg",
+   "bytes": 447636,
+   "sha256": "db16fcd48511f38fc4d4ce4cf72cec85e0a4aa14c483b155beed74f6ccb2e22d",
+   "media_commit": "578a674d5abe1df5124d4dcc138c4901a76b0ceb"
+  },
+  {
+   "file": "ngoai-va-tui/fbig/2026-12-13/04.jpg",
+   "bytes": 396112,
+   "sha256": "a64a9887a4d4c0601d92031cea3644e9a1ed07d0b07690d22c69d37ea5cb54a4",
+   "media_commit": "578a674d5abe1df5124d4dcc138c4901a76b0ceb"
+  },
+  {
+   "file": "ngoai-va-tui/fbig/2026-12-13/05.jpg",
+   "bytes": 441709,
+   "sha256": "6ec752251df187410d882d1ee3489b82221302486d932bb4b6455476e70cfa0d",
+   "media_commit": "578a674d5abe1df5124d4dcc138c4901a76b0ceb"
+  },
+  {
+   "file": "ngoai-va-tui/fbig/2026-12-13/06.jpg",
+   "bytes": 452646,
+   "sha256": "90b9c7669e796d9091d55a768f95a57e13f247c5bcd196cf7eb41bb879e4c4e2",
+   "media_commit": "578a674d5abe1df5124d4dcc138c4901a76b0ceb"
+  },
+  {
+   "file": "ngoai-va-tui/fbig/2026-12-13/07.jpg",
+   "bytes": 472343,
+   "sha256": "d251b57d1d50fc59bed91e777c17d471b74505db97281e00e66b89462b3e9f5b",
+   "media_commit": "578a674d5abe1df5124d4dcc138c4901a76b0ceb"
+  },
+  {
+   "file": "ngoai-va-tui/fbig/2026-12-13/08.jpg",
+   "bytes": 432929,
+   "sha256": "e4a79b2f6dae93d538d3cff79954e0e224bdd8224df8092b3a524529cfa817a5",
+   "media_commit": "578a674d5abe1df5124d4dcc138c4901a76b0ceb"
+  },
+  {
+   "file": "ngoai-va-tui/fbig/2026-12-13/fb.jpg",
+   "bytes": 450905,
+   "sha256": "2cde23e862d56cdc3456ee15b559bb95f84b75d02d3f9ae1a9a713346fcb5bb7",
+   "media_commit": "578a674d5abe1df5124d4dcc138c4901a76b0ceb",
+   "network": "facebook"
+  }
  ]
 }
