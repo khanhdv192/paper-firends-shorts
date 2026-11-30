@@ -1,0 +1,53 @@
+name: Schedule Ông bà nhà tôi to Buffer
+
+on:
+  schedule:
+    - cron: "25 5 * * *"        # 12:25 VN, after the 12:00 episode post frees a slot in Buffer
+    - cron: "35 12 * * *"       # 19:35 VN, after the 19:30 light post
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "channels = list accounts · dry-run = show only · schedule = create posts"
+        type: choice
+        options: [dry-run, channels, schedule]
+        default: dry-run
+      only:
+        description: "only this post key, e.g. 2026-12-14-ep08-ao-mong"
+        required: false
+      channels:
+        description: "only these networks, e.g. facebook (empty = both)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency: buffer-schedule-obnt
+
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Schedule
+        env:
+          BUFFER_KEY: ${{ secrets.BUFFER_API_KEY_OBNT }}
+          CHANNEL_DIR: ong-ba-nha-toi
+          MODE: ${{ inputs.mode || 'schedule' }}
+          ONLY: ${{ inputs.only }}
+          CHANNELS: ${{ inputs.channels }}
+        run: node scripts/schedule_nvt.mjs
+      - name: Save what was scheduled
+        if: always()
+        run: |
+          if ! git diff --quiet ong-ba-nha-toi/state.json; then
+            git config user.name "paper-friends-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add ong-ba-nha-toi/state.json && git commit -m "Ông bà nhà tôi: update scheduled state"
+            for i in 1 2 3 4 5; do
+              git pull --rebase -q origin main && git push && break
+              sleep $((i * 5))
+            done
+          fi

@@ -1,0 +1,267 @@
+{
+ "_doc": "Lịch FB/IG của Ông bà nhà tôi. Workflow 'Schedule Ông bà nhà tôi' (scripts/schedule_nvt.mjs, CHANNEL_DIR=ong-ba-nha-toi) hẹn trên Buffer các bài approved=true trong window_days tới, khi hàng chờ mỗi kênh còn dưới queue_max. Ảnh: ong-ba-nha-toi/fbig/<ngày>/NN.jpg, khoá theo media_commit, SHA-256 trong fbig/manifest.json. Facebook đăng 1 tấm gom 4–6 tranh (facebook.images), Instagram giữ carousel (images). Bài đã hẹn ghi ID ở state.json.",
+ "organization": "6b07e190528590df52113663",
+ "channels": {
+  "facebook": "6b07e1e08541f09ecbabf2e0",
+  "instagram": "6b07e1c48541f09ecbabf222"
+ },
+ "window_days": 14,
+ "queue_max": 10,
+ "posts": [
+  {
+   "key": "2026-11-30-ep02-than-dong",
+   "publish_at": "2026-11-30T12:00:00+07:00",
+   "approved": true,
+   "images": [
+    "ong-ba-nha-toi/fbig/2026-11-30/01.jpg",
+    "ong-ba-nha-toi/fbig/2026-11-30/02.jpg",
+    "ong-ba-nha-toi/fbig/2026-11-30/03.jpg",
+    "ong-ba-nha-toi/fbig/2026-11-30/04.jpg",
+    "ong-ba-nha-toi/fbig/2026-11-30/05.jpg",
+    "ong-ba-nha-toi/fbig/2026-11-30/06.jpg",
+    "ong-ba-nha-toi/fbig/2026-11-30/07.jpg",
+    "ong-ba-nha-toi/fbig/2026-11-30/08.jpg",
+    "ong-ba-nha-toi/fbig/2026-11-30/09.jpg"
+   ],
+   "facebook": {
+    "text": "Bống hỏi bài khó, Ông Cối vuốt râu: \"Cả làng gọi ông là thần đồng.\" 📚\nBà Vấn đang nhặt rau, không ngẩng lên, chỉ nói đúng một câu…\n\nHồi đi học ông bà bạn giỏi môn gì? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh",
+    "images": [
+     "ong-ba-nha-toi/fbig/2026-11-30/fb.jpg"
+    ],
+    "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+   },
+   "instagram": {
+    "text": ""
+   },
+   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+  },
+  {
+   "key": "2026-12-01-bai-nhe-ba",
+   "publish_at": "2026-12-01T19:30:00+07:00",
+   "approved": true,
+   "images": [
+    "ong-ba-nha-toi/fbig/2026-12-01/01.jpg"
+   ],
+   "facebook": {
+    "text": "Giới thiệu nhà tôi: Bà Vấn. 🧣\nKhăn vấn chuẩn chỉnh, đi chợ mặc cả giỏi nhất ngõ. Liếc ông một cái là ông im cả buổi, nhưng tối nào cũng phần ông bát canh nóng.\nBà nhà bạn \"đáng sợ\" nhất lúc nào?\n\n#OngBaNhaToi #ongbanoi #truyentranh"
+   },
+   "instagram": {
+    "text": "Giới thiệu nhà tôi: Bà Vấn. 🧣\nKhăn vấn chuẩn chỉnh, đi chợ mặc cả giỏi nhất ngõ. Liếc ông một cái là ông im cả buổi, nhưng tối nào cũng phần ông bát canh nóng.\nBà nhà bạn \"đáng sợ\" nhất lúc nào?\n\n#OngBaNhaToi #ongbanoi #truyentranh #HaNoi #banoi"
+   },
+   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+  },
+  {
+   "key": "2026-12-02-ep03-ba-vong-ho",
+   "publish_at": "2026-12-02T12:00:00+07:00",
+   "approved": true,
+   "images": [
+    "ong-ba-nha-toi/fbig/2026-12-02/01.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-02/02.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-02/03.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-02/04.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-02/05.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-02/06.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-02/07.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-02/08.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-02/09.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-02/10.jpg"
+   ],
+   "facebook": {
+    "text": "Bà Vấn đi nhảy dân vũ về, khoe cả hội khen bà dẻo nhất đấy! 💃\nÔng Cối nhấp ngụm trà rồi buông đúng một câu… thế là bị bóc mẽ luôn chuyện ba vòng hồ.\n\nSáng nào ông bà bạn cũng đi đâu? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh",
+    "images": [
+     "ong-ba-nha-toi/fbig/2026-12-02/fb.jpg"
+    ],
+    "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+   },
+   "instagram": {
+    "text": "Bà Vấn khoe nhảy dân vũ dẻo nhất hội. Ông Cối chấm mấy điểm đây? 💃\nSáng nào ông bà bạn cũng đi đâu? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh #HaNoi #danvu"
+   },
+   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+  },
+  {
+   "key": "2026-12-03-bai-nhe-bong",
+   "publish_at": "2026-12-03T19:30:00+07:00",
+   "approved": true,
+   "images": [
+    "ong-ba-nha-toi/fbig/2026-12-03/01.jpg"
+   ],
+   "facebook": {
+    "text": "Giới thiệu nhà tôi: Bống, chị của Mít bên Ngoại và tui. 🎀\nỞ với ông bà nội giữa lòng Hà Nội. Hỏi nhiều, nhớ dai, kể lại còn hay hơn. Câu cửa miệng: \"Bống không mách đâu!\"\nHồi bé bạn có hay \"mách\" ông bà không?\n\n#OngBaNhaToi #ongbanoi #truyentranh"
+   },
+   "instagram": {
+    "text": "Giới thiệu nhà tôi: Bống, chị của Mít bên Ngoại và tui. 🎀\nỞ với ông bà nội giữa lòng Hà Nội. Hỏi nhiều, nhớ dai, kể lại còn hay hơn. Câu cửa miệng: \"Bống không mách đâu!\"\nHồi bé bạn có hay \"mách\" ông bà không?\n\n#OngBaNhaToi #ongbanoi #truyentranh #HaNoi #chauchau"
+   },
+   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+  },
+  {
+   "key": "2026-12-04-ep04-chua-thua-ai",
+   "publish_at": "2026-12-04T12:00:00+07:00",
+   "approved": true,
+   "images": [
+    "ong-ba-nha-toi/fbig/2026-12-04/01.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-04/02.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-04/03.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-04/04.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-04/05.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-04/06.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-04/07.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-04/08.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-04/09.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-04/10.jpg"
+   ],
+   "facebook": {
+    "text": "Ông Cối bày bàn cờ, vuốt râu: \"Ông đây chưa thua ai bao giờ đấy!\" ♟️\nBà Vấn đi ngang qua, ngồi xuống đi đúng một nước… thế là ông bắt đầu toát mồ hôi.\n\nÔng bà bạn có ai \"chưa thua bao giờ\" không? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh",
+    "images": [
+     "ong-ba-nha-toi/fbig/2026-12-04/fb.jpg"
+    ],
+    "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+   },
+   "instagram": {
+    "text": "Ông Cối chưa thua ai bao giờ. Cho đến khi Bà Vấn ngồi xuống ♟️\nÔng bà bạn có ai \"chưa thua bao giờ\" không? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh #HaNoi #cotuong"
+   },
+   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+  },
+  {
+   "key": "2026-12-05-bai-nhe-muc",
+   "publish_at": "2026-12-05T19:30:00+07:00",
+   "approved": true,
+   "images": [
+    "ong-ba-nha-toi/fbig/2026-12-05/01.jpg"
+   ],
+   "facebook": {
+    "text": "Giới thiệu nhà tôi: Mực, chó ta \"bốn mắt\" của bà. 🐕\nĐen thui, hai chấm vàng trên mắt. Nghe bà gắt là chui gầm bàn nhanh hơn cả ông.\nNhà bạn có bé chó nào \"tinh ý\" thế không?\n\n#OngBaNhaToi #ongbanoi #truyentranh"
+   },
+   "instagram": {
+    "text": "Giới thiệu nhà tôi: Mực, chó ta \"bốn mắt\" của bà. 🐕\nĐen thui, hai chấm vàng trên mắt. Nghe bà gắt là chui gầm bàn nhanh hơn cả ông.\nNhà bạn có bé chó nào \"tinh ý\" thế không?\n\n#OngBaNhaToi #ongbanoi #truyentranh #HaNoi #chota"
+   },
+   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+  },
+  {
+   "key": "2026-12-07-ep05-che-thai",
+   "publish_at": "2026-12-07T12:00:00+07:00",
+   "approved": true,
+   "images": [
+    "ong-ba-nha-toi/fbig/2026-12-07/01.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-07/02.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-07/03.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-07/04.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-07/05.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-07/06.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-07/07.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-07/08.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-07/09.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-07/10.jpg"
+   ],
+   "facebook": {
+    "text": "Bống hỏi ông bà ngày xưa ai thích ai trước, Bà Vấn đáp ngay: \"Ông mày chứ ai! Đạp xe từ làng bên sang, ba năm trời đấy!\" 🚲\nÔng Cối nấp sau tờ báo cãi là sang… mua chè. Ba năm, ngày nào cũng mua?\n\nÔng bà bạn quen nhau thế nào? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh",
+    "images": [
+     "ong-ba-nha-toi/fbig/2026-12-07/fb.jpg"
+    ],
+    "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+   },
+   "instagram": {
+    "text": "Ông Cối bảo ba năm đạp xe sang làng bên chỉ để mua chè. Bà Vấn có ý kiến khác 🍵\nÔng bà bạn quen nhau thế nào? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh #HaNoi #chuyentinhongba"
+   },
+   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+  },
+  {
+   "key": "2026-12-08-bai-nhe-sao",
+   "publish_at": "2026-12-08T19:30:00+07:00",
+   "approved": true,
+   "images": [
+    "ong-ba-nha-toi/fbig/2026-12-08/01.jpg"
+   ],
+   "facebook": {
+    "text": "Giới thiệu nhà tôi: Sáo Mỏ, sáo nâu của ông. 🐦\nKhông biết hót, chỉ giỏi nhại. Câu nào ông muốn quên, Mỏ nhớ hộ và nhắc to giữa nhà.\nBạn đoán xem câu Mỏ nhại nhiều nhất là câu gì?\n\n#OngBaNhaToi #ongbanoi #truyentranh"
+   },
+   "instagram": {
+    "text": "Giới thiệu nhà tôi: Sáo Mỏ, sáo nâu của ông. 🐦\nKhông biết hót, chỉ giỏi nhại. Câu nào ông muốn quên, Mỏ nhớ hộ và nhắc to giữa nhà.\nBạn đoán xem câu Mỏ nhại nhiều nhất là câu gì?\n\n#OngBaNhaToi #ongbanoi #truyentranh #HaNoi #chimsao"
+   },
+   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+  },
+  {
+   "key": "2026-12-09-ep06-ngay-gi",
+   "publish_at": "2026-12-09T12:00:00+07:00",
+   "approved": true,
+   "images": [
+    "ong-ba-nha-toi/fbig/2026-12-09/01.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-09/02.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-09/03.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-09/04.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-09/05.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-09/06.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-09/07.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-09/08.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-09/09.jpg"
+   ],
+   "facebook": {
+    "text": "Bà Vấn bảo Bống hỏi ông xem hôm nay ngày gì. Ông Cối nhấp ngụm trà, trả lời chắc nịch: \"Thứ Tư! Tối nay có bóng đá!\" ⚽\nRồi cả nhà im phăng phắc…\n\nÔng bà bạn có nhớ ngày cưới không? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh",
+    "images": [
+     "ong-ba-nha-toi/fbig/2026-12-09/fb.jpg"
+    ],
+    "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+   },
+   "instagram": {
+    "text": "Hôm nay là ngày gì? Ông Cối bảo: có bóng đá. Bà Vấn thì im lặng hơi lâu 💐\nÔng bà bạn có nhớ ngày cưới không? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh #HaNoi #ngaycuoi"
+   },
+   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+  },
+  {
+   "key": "2026-12-11-ep07-tra-dac",
+   "publish_at": "2026-12-11T12:00:00+07:00",
+   "approved": true,
+   "images": [
+    "ong-ba-nha-toi/fbig/2026-12-11/01.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-11/02.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-11/03.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-11/04.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-11/05.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-11/06.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-11/07.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-11/08.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-11/09.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-11/10.jpg"
+   ],
+   "facebook": {
+    "text": "Ông Cối dốc cả nắm chè vào ấm: \"Trà phải đặc như này mới gọi là trà!\" 🍵\nBà Vấn nhặt rau, không ngẩng lên, chỉ nhắc đúng một chuyện năm mươi năm… thế là ông sặc luôn.\n\nÔng bà bạn có ai nghiện trà đặc không? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh",
+    "images": [
+     "ong-ba-nha-toi/fbig/2026-12-11/fb.jpg"
+    ],
+    "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+   },
+   "instagram": {
+    "text": "Ông Cối uống trà phải thật đặc. Bà Vấn thì có cách riêng 🍵\nÔng bà bạn có ai nghiện trà đặc không? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh #HaNoi #tradac"
+   },
+   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+  },
+  {
+   "key": "2026-12-14-ep08-ao-mong",
+   "publish_at": "2026-12-14T12:00:00+07:00",
+   "approved": false,
+   "images": [
+    "ong-ba-nha-toi/fbig/2026-12-14/01.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-14/02.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-14/03.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-14/04.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-14/05.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-14/06.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-14/07.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-14/08.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-14/09.jpg",
+    "ong-ba-nha-toi/fbig/2026-12-14/10.jpg"
+   ],
+   "facebook": {
+    "text": "Rét căm căm, Bà Vấn vẫn diện mỗi cái áo len mỏng, xách làn đi chợ 🧺\nÔng Cối ngồi trong nhà buông đúng một câu… thì gió bấc lùa vào cửa. Hắt xì!\n\nÔng bà bạn ai hay mặc phong phanh? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh",
+    "images": [
+     "ong-ba-nha-toi/fbig/2026-12-14/fb.jpg"
+    ],
+    "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+   },
+   "instagram": {
+    "text": "Gió bấc về, Bà Vấn vẫn áo mỏng đi chợ. Ông Cối thì có cách của ông 🧥\nÔng bà bạn ai hay mặc phong phanh? Kể Bống nghe với!\n\n#OngBaNhaToi #ongbanoi #truyentranh #HaNoi #giobac"
+   },
+   "alt": "Truyện tranh Ông bà nhà tôi #8 Áo mỏng: sáng gió bấc, Bà Vấn mặc áo len mỏng xách làn đứng ở cửa, Ông Cối ngồi ghế đẩu, cháu Bống đứng cạnh",
+   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+  }
+ ]
+}
