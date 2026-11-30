@@ -276,9 +276,9 @@
    "file": "ong-ba-nha-toi/fbig/2026-12-04/fb.jpg",
    "drive_id": null,
    "drive_title": "obnt-04-chua-thua-ai-fb.jpg (1 tấm 4–6 tranh, Khanh duyệt 30/11)",
-   "bytes": 507597,
-   "sha256": "0af9850c37a7458db86847c8b8f33da854be60d48af8aff3c3f7d46b6105f75e",
-   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+   "bytes": 507632,
+   "sha256": "3a3e09f1cf85e005edf4b1ca8395b83eee3d6abea3228d03c1ceb378b6a929b7",
+   "media_commit": "d26d078d8aa903727f34a393061da488117b4a78"
   }
  ],
  "2026-12-05": [
@@ -418,11 +418,11 @@
   },
   {
    "file": "ong-ba-nha-toi/fbig/2026-12-09/04.jpg",
-   "drive_id": "1qiUbeH3SeLyRi7JwGLQzzNyvqKX5cD_c",
-   "drive_title": "obnt-06-ngay-gi-ig-4.jpg",
-   "bytes": 430877,
-   "sha256": "cb5c8d33a2bbfaf9697c2a57537bc60e3bb68758e96a59f5f02732269493be38",
-   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+   "drive_id": null,
+   "drive_title": "obnt-06-ngay-gi-ig-4.jpg (lịch 16/12, chỉ trên GitHub + Mac)",
+   "bytes": 431017,
+   "sha256": "f80487f477c1348396b9d62ca86cea86d0283c697b6be2982d52a76f78d4ce23",
+   "media_commit": "d26d078d8aa903727f34a393061da488117b4a78"
   },
   {
    "file": "ong-ba-nha-toi/fbig/2026-12-09/05.jpg",
@@ -450,11 +450,11 @@
   },
   {
    "file": "ong-ba-nha-toi/fbig/2026-12-09/08.jpg",
-   "drive_id": "1rQgZi8HEMp2jJ6US-NrvC0DewpbIJKsA",
-   "drive_title": "obnt-06-ngay-gi-ig-8.jpg",
-   "bytes": 433885,
-   "sha256": "77154c3ed3abf63d59bf117e44912ef9cb7faf10c2c9f8acbc41aeb5fbb72d39",
-   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+   "drive_id": null,
+   "drive_title": "obnt-06-ngay-gi-ig-8.jpg (lịch 16/12, chỉ trên GitHub + Mac)",
+   "bytes": 434065,
+   "sha256": "beb00f52458d78d9c54fe41416f79d95524ac737e9b3d14eaf22643a5315fa5d",
+   "media_commit": "d26d078d8aa903727f34a393061da488117b4a78"
   },
   {
    "file": "ong-ba-nha-toi/fbig/2026-12-09/09.jpg",
@@ -558,9 +558,9 @@
    "file": "ong-ba-nha-toi/fbig/2026-12-11/fb.jpg",
    "drive_id": null,
    "drive_title": "obnt-07-tra-dac-fb.jpg (1 tấm 4–6 tranh, Khanh duyệt 30/11)",
-   "bytes": 468795,
-   "sha256": "67a7b4d7d42d5869445e1764a91a74be2c26f96898f43009f2b1b668428a059f",
-   "media_commit": "0d635e14229545fabb078388a704c32f09f9136b"
+   "bytes": 468821,
+   "sha256": "09c91ec5088e8480cf631dc363eac61e866b288fa810b29689032b0108cf9211",
+   "media_commit": "d26d078d8aa903727f34a393061da488117b4a78"
   }
  ],
  "2026-12-14": [
