@@ -160,9 +160,9 @@
   {
    "file": "ngoai-va-tui/fbig/2026-12-03/fb.jpg",
    "network": "facebook",
-   "bytes": 387499,
-   "sha256": "2e13ca2019bbab0468fe016a15f0596d58c5ff0ee457ec26a0470e92f6181672",
-   "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
+   "bytes": 387692,
+   "sha256": "6898de51e3d501ad1148d58b01107933f0cc3d697d83658076af301ab3121ee1",
+   "media_commit": "23e5262a48cb34f16d86a3f695d60867481d382f"
   }
  ],
  "2026-12-04": [
@@ -243,9 +243,9 @@
   {
    "file": "ngoai-va-tui/fbig/2026-12-05/fb.jpg",
    "network": "facebook",
-   "bytes": 479540,
-   "sha256": "21067bb1f98b630b32e6b71e234d6cf71bb7f8aa7f23a805ff700d108f7dfa3a",
-   "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
+   "bytes": 482054,
+   "sha256": "ac249491868dca95b8f888b0a5036396c3742af943b9a8ebfb3346ec14fb99c9",
+   "media_commit": "23e5262a48cb34f16d86a3f695d60867481d382f"
   }
  ],
  "2026-12-06": [
@@ -316,9 +316,9 @@
   {
    "file": "ngoai-va-tui/fbig/2026-12-06/fb.jpg",
    "network": "facebook",
-   "bytes": 405344,
-   "sha256": "18bdd957975075b99822726a166d94854d3a3c0b7af0022a49703fd9770b5a9a",
-   "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
+   "bytes": 410682,
+   "sha256": "cd40b5cd58d09ac3109f252a318139809ea42b7f2cb5386d096b3d7b77691377",
+   "media_commit": "23e5262a48cb34f16d86a3f695d60867481d382f"
   }
  ],
  "2026-12-08": [
@@ -389,9 +389,9 @@
   {
    "file": "ngoai-va-tui/fbig/2026-12-08/fb.jpg",
    "network": "facebook",
-   "bytes": 433227,
-   "sha256": "3da2ed04b1ac42604a9c3f191b1d5819f69f66ed87cb12fbacc5e60d1516670e",
-   "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
+   "bytes": 437689,
+   "sha256": "50a197eb9e74b2e1997ba9816d63050e43962992840d82775e53c49f694af373",
+   "media_commit": "23e5262a48cb34f16d86a3f695d60867481d382f"
   }
  ],
  "2026-12-10": [
@@ -470,9 +470,9 @@
   {
    "file": "ngoai-va-tui/fbig/2026-12-10/fb.jpg",
    "network": "facebook",
-   "bytes": 412005,
-   "sha256": "058c6223015762a2c0c856cff545155d218d8ddb237c8f7963353462ffa08bc7",
-   "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
+   "bytes": 375529,
+   "sha256": "be7a2ed5c46e4416eaa0dc0294ce0ee728839ce9f8f8afe3102f164c9fd886dd",
+   "media_commit": "23e5262a48cb34f16d86a3f695d60867481d382f"
   }
  ],
  "2026-12-12": [
@@ -543,9 +543,9 @@
   {
    "file": "ngoai-va-tui/fbig/2026-12-12/fb.jpg",
    "network": "facebook",
-   "bytes": 466705,
-   "sha256": "6f8d7c5f0fd5752dacbd880d02cdb8c0c6c679bb62d3f8661d80f7a2e7cc0b3c",
-   "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
+   "bytes": 473903,
+   "sha256": "688e6f84e4e54e60c75256a5cc8cc2fef7816b37cc5a9421f49c5ee521d41115",
+   "media_commit": "23e5262a48cb34f16d86a3f695d60867481d382f"
   }
  ]
 }
