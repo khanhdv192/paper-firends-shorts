@@ -343,13 +343,15 @@
     "instagram",
     "facebook"
    ],
-   "media_commit": "1de70c7098c83ceb75da4f412d949ceccd50df48"
+   "media_commit": "1de70c7098c83ceb75da4f412d949ceccd50df48",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_PaperSleighRide",
    "kind": "release",
    "title": "🎶 New on YouTube: Paper Sleigh Ride 🛷 Christmas Sleigh Song for Kids",
-   "publish_at": "2026-12-03T18:00:00+07:00",
+   "publish_at": "2026-12-01T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/piMVDilIACk"
    ],
@@ -369,7 +371,7 @@
    "key": "rel_LittleLunasLantern",
    "kind": "release",
    "title": "🎶 New on YouTube: Little Luna's Lantern 🌙 Bedtime Song for Kids",
-   "publish_at": "2026-12-05T18:00:00+07:00",
+   "publish_at": "2026-12-10T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/JsfUhqlQ8NI"
    ],
@@ -389,7 +391,7 @@
    "key": "rel_PaperSnowflakes",
    "kind": "release",
    "title": "🎶 New on YouTube: Paper Snowflakes ❄️ Fold, Snip & Count Winter Song for Kids",
-   "publish_at": "2026-12-08T18:00:00+07:00",
+   "publish_at": "2026-12-03T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/01jJZVOvj10"
    ],
@@ -423,7 +425,9 @@
     "instagram",
     "facebook"
    ],
-   "media_commit": "1de70c7098c83ceb75da4f412d949ceccd50df48"
+   "media_commit": "1de70c7098c83ceb75da4f412d949ceccd50df48",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_HighOnTheRooftop",
@@ -443,7 +447,9 @@
     "instagram",
     "facebook"
    ],
-   "media_commit": "1de70c7098c83ceb75da4f412d949ceccd50df48"
+   "media_commit": "1de70c7098c83ceb75da4f412d949ceccd50df48",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_JingleBells",
@@ -489,7 +495,7 @@
    "key": "rel_DeckTheHalls",
    "kind": "release",
    "title": "🎶 New on YouTube: Deck the Halls ⛸️ Fa La La Frozen Pond Party for Kids",
-   "publish_at": "2026-12-02T18:00:00+07:00",
+   "publish_at": "2026-12-08T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/cOzRl2NlXL0"
    ],
@@ -509,7 +515,7 @@
    "key": "rel_JollyOldSaintNicholas",
    "kind": "release",
    "title": "🎶 New on YouTube: Jolly Old Saint Nicholas 🎅 Whisper Your Christmas Wish",
-   "publish_at": "2026-12-06T18:00:00+07:00",
+   "publish_at": "2026-12-22T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/g93e-45tazc"
    ],
@@ -549,7 +555,7 @@
    "key": "rel_UpOnTheHousetop",
    "kind": "release",
    "title": "🎶 New on YouTube: Up on the Housetop 🦌 Ho Ho Ho! Shadow Puppet Christmas Song",
-   "publish_at": "2026-12-09T18:00:00+07:00",
+   "publish_at": "2026-12-24T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/62xouH0w9WU"
    ],
@@ -583,7 +589,9 @@
     "instagram",
     "facebook"
    ],
-   "media_commit": "767cce0a42307bda04c8edddad501249c27f5303"
+   "media_commit": "767cce0a42307bda04c8edddad501249c27f5303",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_WobbleWobblePenguin",
@@ -603,7 +611,9 @@
     "instagram",
     "facebook"
    ],
-   "media_commit": "767cce0a42307bda04c8edddad501249c27f5303"
+   "media_commit": "767cce0a42307bda04c8edddad501249c27f5303",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11) · chờ bản dài"
   },
   {
    "key": "rel_WobbleWobblePenguin_IglooStage",
@@ -623,7 +633,9 @@
     "instagram",
     "facebook"
    ],
-   "media_commit": "767cce0a42307bda04c8edddad501249c27f5303"
+   "media_commit": "767cce0a42307bda04c8edddad501249c27f5303",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_WobbleWobblePenguin_SnowDisco",
@@ -643,7 +655,9 @@
     "instagram",
     "facebook"
    ],
-   "media_commit": "767cce0a42307bda04c8edddad501249c27f5303"
+   "media_commit": "767cce0a42307bda04c8edddad501249c27f5303",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_TheTwelveDaysOfChristmas",
@@ -703,7 +717,9 @@
     "instagram",
     "facebook"
    ],
-   "media_commit": "c9783274f3973915aa230abc0e25599a84ce5598"
+   "media_commit": "c9783274f3973915aa230abc0e25599a84ce5598",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_TickTockMorning",
@@ -723,7 +739,9 @@
     "instagram",
     "facebook"
    ],
-   "media_commit": "c6bd19146b74e9dfee0f823ebe25a2fce922c564"
+   "media_commit": "c6bd19146b74e9dfee0f823ebe25a2fce922c564",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_PaperFriends_NurseryRhymes_3",
@@ -749,7 +767,7 @@
    "key": "rel_BoomBoomPop",
    "kind": "release",
    "title": "🎶 New on YouTube: Boom Boom Pop! 🎆 New Year Dance Song for Kids",
-   "publish_at": "2026-12-28T18:00:00+07:00",
+   "publish_at": "2026-12-29T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/_Hncuf7NArI"
    ],
@@ -783,13 +801,15 @@
     "instagram",
     "facebook"
    ],
-   "media_commit": "df248218ac3a1d7677491ec648e892a0b72202e3"
+   "media_commit": "df248218ac3a1d7677491ec648e892a0b72202e3",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_BoomBoomPop_LunarNewYear",
    "kind": "release",
    "title": "🎶 New on YouTube: Boom Boom Pop! 🧧 Lunar New Year Dance Song for Kids",
-   "publish_at": "2027-01-24T18:00:00+07:00",
+   "publish_at": "2027-01-21T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/yWbpXxZs95A"
    ],
@@ -883,7 +903,9 @@
     "instagram",
     "facebook"
    ],
-   "media_commit": "9b93271e68f02d29a61eac572e248c8ce2672c08"
+   "media_commit": "9b93271e68f02d29a61eac572e248c8ce2672c08",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_TwinkleTwinkle_StarFriend",
@@ -903,13 +925,15 @@
     "facebook"
    ],
    "sha256": "68a2ec244b4ceba22c3c4d91c53381bc23019deeeb2545516914fea2f1959dcb",
-   "media_commit": "9abc6fca19e6b93ea00c9ab415e584bcd7f5421e"
+   "media_commit": "9abc6fca19e6b93ea00c9ab415e584bcd7f5421e",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_HappyBirthday",
    "kind": "release",
    "title": "🎶 New on YouTube: Happy Birthday Song 🎂 Surprise Party for Kids",
-   "publish_at": "2026-12-19T18:00:00+07:00",
+   "publish_at": "2026-12-17T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/AYxJN3O1RQM"
    ],
@@ -943,7 +967,9 @@
     "facebook"
    ],
    "sha256": "dc4287e6d6a825837ba8fedeca353e36e39a89767a58bf8b2f335b0b0944fdaf",
-   "media_commit": "9abc6fca19e6b93ea00c9ab415e584bcd7f5421e"
+   "media_commit": "9abc6fca19e6b93ea00c9ab415e584bcd7f5421e",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_PaperSleighRide_NorthernLights",
@@ -963,7 +989,9 @@
     "facebook"
    ],
    "sha256": "a5de17f60befd547faf8070e49caed5ed148d47f16af6083cf2da78b2323363e",
-   "media_commit": "9abc6fca19e6b93ea00c9ab415e584bcd7f5421e"
+   "media_commit": "9abc6fca19e6b93ea00c9ab415e584bcd7f5421e",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_SnowStompDance_SnowyHill",
@@ -983,7 +1011,9 @@
     "facebook"
    ],
    "sha256": "83482f8ed4c9a452e55e4befb65d3f0bfbb781b662354a1a48076e0843836138",
-   "media_commit": "9abc6fca19e6b93ea00c9ab415e584bcd7f5421e"
+   "media_commit": "9abc6fca19e6b93ea00c9ab415e584bcd7f5421e",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_PaperSnowflakes_A",
@@ -1003,7 +1033,9 @@
     "facebook"
    ],
    "sha256": "257800586f02f17efcc8f2a8379f31a3f06dfa2ba9883b27df0efed117c7662c",
-   "media_commit": "9abc6fca19e6b93ea00c9ab415e584bcd7f5421e"
+   "media_commit": "9abc6fca19e6b93ea00c9ab415e584bcd7f5421e",
+   "manual": true,
+   "archived": "kho lưu trữ 30/11/2026 (lịch 2 bài/tuần, Khanh duyệt 29/11)"
   },
   {
    "key": "rel_PaperFriends_Originals_1",
@@ -1029,7 +1061,7 @@
    "key": "rel_WiggleWakeUp",
    "kind": "release",
    "title": "🎶 New on YouTube: Wiggle Wake-Up 🌞 Freeze Dance Song for Kids",
-   "publish_at": "2027-01-19T18:00:00+07:00",
+   "publish_at": "2027-02-11T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/hVghc_XqXo0"
    ],
@@ -1049,7 +1081,7 @@
    "key": "rel_KindHands",
    "kind": "release",
    "title": "🎶 New on YouTube: Kind Hands 🤝 Kindness Song for Kids",
-   "publish_at": "2027-01-26T18:00:00+07:00",
+   "publish_at": "2027-01-19T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/r2HMIje6UOA"
    ],
@@ -1069,7 +1101,7 @@
    "key": "rel_LavendersBlue",
    "kind": "release",
    "title": "🎶 New on YouTube: Lavender's Blue 💜 Dilly Dilly Nursery Rhyme for Kids",
-   "publish_at": "2027-01-28T18:00:00+07:00",
+   "publish_at": "2027-01-26T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/9ZBpwro1g7I"
    ],
@@ -1089,7 +1121,7 @@
    "key": "rel_LullabyForAFriend",
    "kind": "release",
    "title": "🎶 New on YouTube: Lullaby for a Friend 🌙 Bedtime Song for Kids",
-   "publish_at": "2027-01-30T18:00:00+07:00",
+   "publish_at": "2027-01-28T18:00:00+07:00",
    "youtube": [
     "https://youtu.be/f8rA4Hqh-wE"
    ],
