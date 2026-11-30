@@ -368,6 +368,26 @@
    "media_commit": "1de70c7098c83ceb75da4f412d949ceccd50df48"
   },
   {
+   "key": "rel_PaperFriends_ChannelIntro",
+   "kind": "release",
+   "title": "🎈 New on YouTube: Meet the Paper Friends! Songs & Stories for Little Ones",
+   "publish_at": "2026-12-10T08:00:00+07:00",
+   "youtube": [
+    "https://youtu.be/pSpnc9cZ_n8"
+   ],
+   "image": "images/PaperFriends_ChannelIntro.jpg",
+   "alt": "Meet the Paper Friends! Songs & Stories thumbnail with Luna, Pip and Puff, Paper Friends",
+   "caption": "🎈 New on YouTube: Meet the Paper Friends! Songs & Stories for Little Ones\n\nSongs and stories that help little ones with brushing, bedtime and big feelings. New story series start in January! Watch on our YouTube channel: Paper Friends (link in bio) ▶️\n\n#kidssongs #toddlers #bedtimestories #preschool #paperfriends",
+   "caption_facebook": "🎈 New on YouTube: Meet the Paper Friends! Songs & Stories for Little Ones\n\nSongs and stories that help little ones with brushing, bedtime and big feelings. New story series start in January!\n▶️ Watch now: https://youtu.be/pSpnc9cZ_n8\n\n#kidssongs #toddlers #bedtimestories #preschool #paperfriends",
+   "channels": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "sha256": "b460e6b0721eef545f177ba3b51ea5e72215648dd1bba20527e49fb2e4f2c967",
+   "media_commit": "12b333550bc5abe295cd83d50472a5ddc521ee6a"
+  },
+  {
    "key": "rel_LittleLunasLantern",
    "kind": "release",
    "title": "🎶 New on YouTube: Little Luna's Lantern 🌙 Bedtime Song for Kids",
