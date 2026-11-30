@@ -41,12 +41,13 @@ async function queued(channelId) {
   return d.posts.edges.length;
 }
 
-async function imageUrls(p) {
+async function imageUrls(p, n) {
   const urls = [];
-  for (const f of p.images) {
+  const files = p[n]?.images || p.images, commit = p[n]?.media_commit || p.media_commit;
+  for (const f of files) {
     const m = manifest[f];
     if (!m) throw new Error(`${p.key}: ${f} is not in fbig/manifest.json`);
-    const url = `https://raw.githubusercontent.com/${REPO}/${p.media_commit}/${f}`;
+    const url = `https://raw.githubusercontent.com/${REPO}/${commit}/${f}`;
     const r = await fetch(url);
     if (!r.ok) throw new Error(`${p.key}: ${f} HTTP ${r.status}`);
     if (sha(Buffer.from(await r.arrayBuffer())) !== m.sha256) throw new Error(`${p.key}: ${f} does not match its SHA-256`);
@@ -79,7 +80,7 @@ async function main() {
       if (!p[n]?.text) { console.log(`! ${p.key} ${n}: no caption`); continue; }
       if (room[n] <= 0) { console.log(`- ${p.key} ${n}: Buffer queue full, waits`); continue; }
       try {
-        const urls = await imageUrls(p);
+        const urls = await imageUrls(p, n);
         if (MODE !== "schedule") { console.log(`would schedule ${p.key} ${n} ${p.publish_at} (${urls.length} images)`); continue; }
         const input = { channelId: cfg.channels[n], text: p[n].text, needsApproval: false, schedulingType: "automatic",
           mode: "customScheduled", dueAt: new Date(t).toISOString(),

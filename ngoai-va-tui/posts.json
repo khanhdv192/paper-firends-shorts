@@ -1,5 +1,5 @@
 {
- "_doc": "Lịch FB/IG của Ngoại và tui. Workflow 'Schedule Ngoại và tui' (scripts/schedule_nvt.mjs) hẹn trên Buffer các bài approved=true trong window_days tới, khi hàng chờ mỗi kênh còn dưới queue_max. Ảnh: ngoai-va-tui/fbig/<ngày>/NN.jpg, khoá theo media_commit, SHA-256 trong fbig/manifest.json. Bài đã hẹn ghi ID ở ngoai-va-tui/state.json.",
+ "_doc": "Lịch FB/IG của Ngoại và tui. Workflow 'Schedule Ngoại và tui' (scripts/schedule_nvt.mjs) hẹn trên Buffer các bài approved=true trong window_days tới, khi hàng chờ mỗi kênh còn dưới queue_max. Ảnh: ngoai-va-tui/fbig/<ngày>/NN.jpg, khoá theo media_commit, SHA-256 trong fbig/manifest.json. Bài đã hẹn ghi ID ở ngoai-va-tui/state.json. Facebook đăng 1 tấm gom 4–6 tranh (facebook.images + facebook.media_commit), Instagram giữ carousel (images).",
  "organization": "6b0523897809c244fed31cfa",
  "channels": {
   "facebook": "6b0650848541f09ecb960416",
@@ -38,7 +38,11 @@
    ],
    "media_commit": "5d58d46f308365b19abd38a6437329435fbefb77",
    "facebook": {
-    "text": "#5 · Răng ngủ\n\nTối nào ngoại cũng cho răng vô ly ngủ riêng. Tui thấy thương cái răng ngoại quá trời…\n\nRăng sữa của bé nhà bạn giờ đang \"ngủ\" ở đâu? Kể tui nghe với!\n\n#NgoaiVaTui #ongbavachau #truyentranh"
+    "text": "#5 · Răng ngủ\n\nTối nào ngoại cũng cho răng vô ly ngủ riêng. Tui thấy thương cái răng ngoại quá trời…\n\nRăng sữa của bé nhà bạn giờ đang \"ngủ\" ở đâu? Kể tui nghe với!\n\n#NgoaiVaTui #ongbavachau #truyentranh",
+    "images": [
+     "ngoai-va-tui/fbig/2026-12-01/fb.jpg"
+    ],
+    "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
    },
    "instagram": {
     "text": "#5 · Răng ngủ\n\nTối nào ngoại cũng cho răng vô ly ngủ riêng. Tui thấy thương cái răng ngoại quá trời…\n\nRăng sữa của bé nhà bạn giờ đang \"ngủ\" ở đâu? Kể tui nghe với!\n\n#NgoaiVaTui #MitHoi #ongbavachau #chuyennhangoai #truyentranh"
@@ -76,7 +80,11 @@
    ],
    "media_commit": "5d58d46f308365b19abd38a6437329435fbefb77",
    "facebook": {
-    "text": "#6 · Khủng long\n\nÔng ngoại nói hồi xưa ông cưỡi khủng long đi học. Nghe xong tui có một câu hỏi quan trọng cho ngoại…\n\nÔng bà nhà bạn hay kể chuyện hồi xưa nào nhất?\n\n#NgoaiVaTui #ongbavachau #truyentranh"
+    "text": "#6 · Khủng long\n\nÔng ngoại nói hồi xưa ông cưỡi khủng long đi học. Nghe xong tui có một câu hỏi quan trọng cho ngoại…\n\nÔng bà nhà bạn hay kể chuyện hồi xưa nào nhất?\n\n#NgoaiVaTui #ongbavachau #truyentranh",
+    "images": [
+     "ngoai-va-tui/fbig/2026-12-03/fb.jpg"
+    ],
+    "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
    },
    "instagram": {
     "text": "#6 · Khủng long\n\nÔng ngoại nói hồi xưa ông cưỡi khủng long đi học. Nghe xong tui có một câu hỏi quan trọng cho ngoại…\n\nÔng bà nhà bạn hay kể chuyện hồi xưa nào nhất?\n\n#NgoaiVaTui #MitHoi #ongbavachau #chuyennhangoai #truyentranh"
@@ -113,7 +121,11 @@
    ],
    "media_commit": "5d58d46f308365b19abd38a6437329435fbefb77",
    "facebook": {
-    "text": "#7 · Dậy với gà\n\nSáng nào ông ngoại cũng dậy sớm hơn ông mặt trời. Tui hỏi bí quyết, ông chỉ liền. Mà gà nhà ngoại hông chịu hợp tác…\n\nNhà bạn ai dậy sớm nhất, người hay gà?\n\n#NgoaiVaTui #ongbavachau #truyentranh"
+    "text": "#7 · Dậy với gà\n\nSáng nào ông ngoại cũng dậy sớm hơn ông mặt trời. Tui hỏi bí quyết, ông chỉ liền. Mà gà nhà ngoại hông chịu hợp tác…\n\nNhà bạn ai dậy sớm nhất, người hay gà?\n\n#NgoaiVaTui #ongbavachau #truyentranh",
+    "images": [
+     "ngoai-va-tui/fbig/2026-12-05/fb.jpg"
+    ],
+    "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
    },
    "instagram": {
     "text": "#7 · Dậy với gà\n\nSáng nào ông ngoại cũng dậy sớm hơn ông mặt trời. Tui hỏi bí quyết, ông chỉ liền. Mà gà nhà ngoại hông chịu hợp tác…\n\nNhà bạn ai dậy sớm nhất, người hay gà?\n\n#NgoaiVaTui #MitHoi #ongbavachau #chuyennhangoai #truyentranh"
@@ -135,7 +147,11 @@
    ],
    "media_commit": "5d58d46f308365b19abd38a6437329435fbefb77",
    "facebook": {
-    "text": "#8 · Ông trời khóc\n\nNgoại nói trời mưa là tại ông trời khóc. Mà ai chọc ông trời khóc vậy ta? Ngoại nhìn tui một cái… là tui hiểu liền.\n\nBé nhà bạn có chịu ăn cơm ngoan hông?\n\nCòn nữa: tuần này con nít nhà bạn hỏi câu gì khó đỡ? Gửi tui, biết đâu Mít hỏi lại trong tập sau!\n\n#NgoaiVaTui #ongbavachau #truyentranh"
+    "text": "#8 · Ông trời khóc\n\nNgoại nói trời mưa là tại ông trời khóc. Mà ai chọc ông trời khóc vậy ta? Ngoại nhìn tui một cái… là tui hiểu liền.\n\nBé nhà bạn có chịu ăn cơm ngoan hông?\n\nCòn nữa: tuần này con nít nhà bạn hỏi câu gì khó đỡ? Gửi tui, biết đâu Mít hỏi lại trong tập sau!\n\n#NgoaiVaTui #ongbavachau #truyentranh",
+    "images": [
+     "ngoai-va-tui/fbig/2026-12-06/fb.jpg"
+    ],
+    "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
    },
    "instagram": {
     "text": "#8 · Ông trời khóc\n\nNgoại nói trời mưa là tại ông trời khóc. Mà ai chọc ông trời khóc vậy ta? Ngoại nhìn tui một cái… là tui hiểu liền.\n\nBé nhà bạn có chịu ăn cơm ngoan hông?\n\nCòn nữa: tuần này con nít nhà bạn hỏi câu gì khó đỡ? Gửi tui, biết đâu Mít hỏi lại trong tập sau!\n\n#NgoaiVaTui #MitHoi #ongbavachau #chuyennhangoai #truyentranh"
@@ -157,7 +173,11 @@
    ],
    "media_commit": "5d58d46f308365b19abd38a6437329435fbefb77",
    "facebook": {
-    "text": "#9 · Heo rừng\n\nNửa đêm có con gì kêu khò khò… ngoại nói là heo rừng. Tui với Vàng đi bắt liền…\n\nNhà bạn có \"heo rừng\" nào hông?\n\n#NgoaiVaTui #ongbavachau #truyentranh"
+    "text": "#9 · Heo rừng\n\nNửa đêm có con gì kêu khò khò… ngoại nói là heo rừng. Tui với Vàng đi bắt liền…\n\nNhà bạn có \"heo rừng\" nào hông?\n\n#NgoaiVaTui #ongbavachau #truyentranh",
+    "images": [
+     "ngoai-va-tui/fbig/2026-12-08/fb.jpg"
+    ],
+    "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
    },
    "instagram": {
     "text": "#9 · Heo rừng\n\nNửa đêm có con gì kêu khò khò… ngoại nói là heo rừng. Tui với Vàng đi bắt liền…\n\nNhà bạn có \"heo rừng\" nào hông?\n\n#NgoaiVaTui #MitHoi #ongbavachau #chuyennhangoai #truyentranh"
@@ -180,7 +200,11 @@
    ],
    "media_commit": "5d58d46f308365b19abd38a6437329435fbefb77",
    "facebook": {
-    "text": "#10 · Tiền tóc bạc\n\nNhổ tóc bạc cho ngoại là có tiền… tui đếm từng sợi để gom mua xe đạp. Ai dè ông ngoại cũng đòi bán.\n\nHồi nhỏ bạn có nhổ tóc bạc ăn tiền hông?\n\n#NgoaiVaTui #ongbavachau #truyentranh"
+    "text": "#10 · Tiền tóc bạc\n\nNhổ tóc bạc cho ngoại là có tiền… tui đếm từng sợi để gom mua xe đạp. Ai dè ông ngoại cũng đòi bán.\n\nHồi nhỏ bạn có nhổ tóc bạc ăn tiền hông?\n\n#NgoaiVaTui #ongbavachau #truyentranh",
+    "images": [
+     "ngoai-va-tui/fbig/2026-12-10/fb.jpg"
+    ],
+    "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
    },
    "instagram": {
     "text": "#10 · Tiền tóc bạc\n\nNhổ tóc bạc cho ngoại là có tiền… tui đếm từng sợi để gom mua xe đạp. Ai dè ông ngoại cũng đòi bán.\n\nHồi nhỏ bạn có nhổ tóc bạc ăn tiền hông?\n\n#NgoaiVaTui #MitHoi #ongbavachau #chuyennhangoai #truyentranh"
@@ -202,7 +226,11 @@
    ],
    "media_commit": "5d58d46f308365b19abd38a6437329435fbefb77",
    "facebook": {
-    "text": "#11 · Trăng theo\n\nĐi đâu trăng cũng theo tui… tui mời trăng vô nhà ngủ chung mà trăng hông chịu. Ngoại có cách liền!\n\nHồi nhỏ bạn từng \"bắt\" trăng kiểu gì?\n\n#NgoaiVaTui #ongbavachau #truyentranh"
+    "text": "#11 · Trăng theo\n\nĐi đâu trăng cũng theo tui… tui mời trăng vô nhà ngủ chung mà trăng hông chịu. Ngoại có cách liền!\n\nHồi nhỏ bạn từng \"bắt\" trăng kiểu gì?\n\n#NgoaiVaTui #ongbavachau #truyentranh",
+    "images": [
+     "ngoai-va-tui/fbig/2026-12-12/fb.jpg"
+    ],
+    "media_commit": "9d611a396bbf8e3550f8cfacbbba5d5cf894d737"
    },
    "instagram": {
     "text": "#11 · Trăng theo\n\nĐi đâu trăng cũng theo tui… tui mời trăng vô nhà ngủ chung mà trăng hông chịu. Ngoại có cách liền!\n\nHồi nhỏ bạn từng \"bắt\" trăng kiểu gì?\n\n#NgoaiVaTui #MitHoi #ongbavachau #chuyennhangoai #truyentranh"
