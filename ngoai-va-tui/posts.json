@@ -239,7 +239,7 @@
   {
    "key": "2026-12-13-ep12-goi-ma",
    "publish_at": "2026-12-13T19:30:00+07:00",
-   "approved": false,
+   "approved": true,
    "images": [
     "ngoai-va-tui/fbig/2026-12-13/01.jpg",
     "ngoai-va-tui/fbig/2026-12-13/02.jpg",
